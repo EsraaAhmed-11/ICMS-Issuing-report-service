@@ -50,7 +50,7 @@ namespace Infrastructure.Extensions
       services.AddScoped<IMEmergencyReportRepo, MEmergencyReportRepo>();
       //services.AddScoped<IMNotificationRepo, MNotificationRepo>();
       services.AddScoped<IFileRepo, FileRepo>();
-      services.AddScoped<IMReportRepo, MReportRepo>();
+      services.AddScoped<IMReportRepo, MobileReportRepo>();
       services.AddScoped<IRoleService, RoleService>();
       services.AddScoped<ICategoryRepo, CategoryRepo>();
       services.AddScoped<ISocialMediaReportService, SocialMediaReportService>();

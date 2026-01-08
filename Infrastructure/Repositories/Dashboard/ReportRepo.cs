@@ -19,8 +19,10 @@ using Infrastructure.Data;
 using Microsoft.AspNetCore.Http;
 using Microsoft.EntityFrameworkCore;
 using System.Globalization;
-using NotificationService.Models;
+//using Infrastructure.Services.NotificationService.Models;
 using Application.Interfaces.NotificationService;
+//using Domain.Events;
+using NotificationService.Models;
 
 namespace Infrastructure.Repositories.Dashboard
 {

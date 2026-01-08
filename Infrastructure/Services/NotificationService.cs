@@ -1,5 +1,6 @@
 ﻿using Application.Interfaces.NotificationService;
 using Domain.Enums;
+//using Domain.Events;
 using MassTransit;
 using MassTransit.Transports;
 using NotificationService.Models;

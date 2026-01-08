@@ -16,13 +16,13 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace API.Controllers.MobileApp
 {
-    public class MReportController : BaseApiController
+    public class MobileReportController : BaseApiController
     {
         private readonly IMReportRepo _reportRepo;
         private readonly ISocialMediaReportService _socialMediaReportService;
         private readonly IMEmergencyReportRepo _emergencyReportRepo;
 
-        public MReportController(IMReportRepo reportRepo , ISocialMediaReportService socialMediaReportService, IMEmergencyReportRepo emergencyReportRepo)
+        public MobileReportController(IMReportRepo reportRepo , ISocialMediaReportService socialMediaReportService, IMEmergencyReportRepo emergencyReportRepo)
         {
             _reportRepo = reportRepo;
             _socialMediaReportService = socialMediaReportService;

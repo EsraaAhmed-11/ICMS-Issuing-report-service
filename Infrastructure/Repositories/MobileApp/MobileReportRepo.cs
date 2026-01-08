@@ -21,21 +21,21 @@ using Microsoft.Extensions.Logging;
 
 namespace Application.Repositories.MobileApp
 {
-    public class MReportRepo : BaseRepo<IssueReport>, IMReportRepo
+    public class MobileReportRepo : BaseRepo<IssueReport>, IMReportRepo
     {
         private readonly IMapper _mapper;
         private readonly IFileRepo _fileRepo;
         private readonly IHttpContextAccessor _httpContextAccessor;
         private readonly IAIClassifierService _aiClassifierService;
-        private readonly ILogger<MReportRepo> _logger;
+        private readonly ILogger<MobileReportRepo> _logger;
 
-        public MReportRepo(
+        public MobileReportRepo(
             DataContext context,
             IMapper mapper,
             IFileRepo fileRepo,
             IHttpContextAccessor httpContextAccessor,
             IAIClassifierService aiClassifierService,
-            ILogger<MReportRepo> logger)
+            ILogger<MobileReportRepo> logger)
             : base(context, mapper)
         {
             _mapper = mapper;
